@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Visual Story Quiz",
+  "description": "An interactive quiz application where lecturers can create visual stories with questions, and AI generates background images and icons to enhance the learning experience, similar to Kahoot.",
+  "requestFramePermissions": []
+}
